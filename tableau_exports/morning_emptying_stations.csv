@@ -1,0 +1,11 @@
+station,departures,arrivals,net_outflow,net_outflow_per_day
+"Waterloo Station 3, Waterloo",1684,23,1661,185.0
+"Waterloo Station 1, Waterloo",743,187,556,62.0
+"Waterloo Station 2, Waterloo",463,6,457,51.0
+"Argyle Street, Kings Cross",519,143,376,42.0
+"Boston Place, Marylebone",350,115,235,26.0
+"Eagle Wharf Road, Hoxton",299,67,232,26.0
+"Wapping Lane, Wapping",198,39,159,18.0
+"Macclesfield Rd, St Lukes",190,34,156,17.0
+"Pitfield Street Central, Hoxton",175,22,153,17.0
+"Pitfield Street North,Hoxton",209,64,145,16.0
