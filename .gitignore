@@ -1,0 +1,4 @@
+# Large files stay out of the repo (download the CSV from TfL)
+*.db
+*.csv
+!tableau_exports/*.csv
