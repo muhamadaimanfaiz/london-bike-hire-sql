@@ -1,0 +1,8 @@
+Results of sql/00_build_journeys_table.sql
+
+## Row count after loading (436,202)
+
+total_rows
+----------
+436202    
+

@@ -1,0 +1,53 @@
+Results of sql/05_morning_station_imbalance.sql
+
+## Stations that empty in the morning
+
+station                         | departures | arrivals | net_outflow | net_outflow_per_day
+--------------------------------+------------+----------+-------------+--------------------
+Waterloo Station 3, Waterloo    | 1684       | 23       | 1661        | 185.0              
+Waterloo Station 1, Waterloo    | 743        | 187      | 556         | 62.0               
+Waterloo Station 2, Waterloo    | 463        | 6        | 457         | 51.0               
+Argyle Street, Kings Cross      | 519        | 143      | 376         | 42.0               
+Boston Place, Marylebone        | 350        | 115      | 235         | 26.0               
+Eagle Wharf Road, Hoxton        | 299        | 67       | 232         | 26.0               
+Wapping Lane, Wapping           | 198        | 39       | 159         | 18.0               
+Macclesfield Rd, St Lukes       | 190        | 34       | 156         | 17.0               
+Pitfield Street Central, Hoxton | 175        | 22       | 153         | 17.0               
+Pitfield Street North,Hoxton    | 209        | 64       | 145         | 16.0               
+
+## Stations that fill up in the morning (docks need emptying)
+
+station                             | departures | arrivals | net_outflow | net_outflow_per_day
+------------------------------------+------------+----------+-------------+--------------------
+Queen Street 1, Bank                | 99         | 989      | -890        | -99.0              
+St. James's Square, St. James's     | 56         | 734      | -678        | -75.0              
+Moorfields, Moorgate                | 101        | 679      | -578        | -64.0              
+Holborn Circus, Holborn             | 39         | 564      | -525        | -58.0              
+Imperial College, Knightsbridge     | 73         | 577      | -504        | -56.0              
+Newgate Street , St. Paul's         | 31         | 506      | -475        | -53.0              
+Queen Street 2, Bank                | 88         | 531      | -443        | -49.0              
+Brushfield Street, Liverpool Street | 75         | 484      | -409        | -45.0              
+Soho Square , Soho                  | 55         | 410      | -355        | -39.0              
+Stonecutter Street, Holborn         | 10         | 358      | -348        | -39.0              
+
+## How concentrated is the problem? Share of all morning net outflow coming from the three Waterloo stations
+
+emptying_stations | total_net_outflow | waterloo_net_outflow | waterloo_pct
+------------------+-------------------+----------------------+-------------
+492               | 30673             | 2674                 | 8.7         
+
+## Evening check (16:00-19:59 on working days): does the flow reverse?
+
+station                          | departures | arrivals | net_outflow
+---------------------------------+------------+----------+------------
+Queen Street 2, Bank             | 630        | 164      | 466        
+Queen Street 1, Bank             | 665        | 200      | 465        
+Newgate Street , St. Paul's      | 501        | 56       | 445        
+Moorfields, Moorgate             | 538        | 154      | 384        
+Holborn Circus, Holborn          | 469        | 106      | 363        
+St. James's Square, St. James's  | 544        | 208      | 336        
+Cheapside, Bank                  | 469        | 168      | 301        
+Museum of London, Barbican       | 351        | 56       | 295        
+Queen's Gate (North), Kensington | 321        | 48       | 273        
+Worship Street, Shoreditch       | 328        | 56       | 272        
+

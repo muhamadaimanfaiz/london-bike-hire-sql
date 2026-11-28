@@ -1,0 +1,46 @@
+Results of sql/01_check_and_clean.sql
+
+## First look at the data
+
+rental_id | start_time       | end_time         | start_station                              | end_station                                | duration_seconds
+----------+------------------+------------------+--------------------------------------------+--------------------------------------------+-----------------
+158448278 | 2026-05-31 23:59 | 2026-06-01 02:17 | Timber Lodge, Queen Elizabeth Olympic Park | Timber Lodge, Queen Elizabeth Olympic Park | 8296            
+158448279 | 2026-05-31 23:59 | 2026-06-01 00:02 | Pott Street, Bethnal Green                 | Pritchard's Road, Bethnal Green            | 208             
+158448280 | 2026-05-31 23:59 | 2026-06-01 00:05 | Maplin Street, Mile End                    | Aston Street, Stepney                      | 359             
+158448281 | 2026-06-01 00:00 | 2026-06-01 00:23 | Wright's Lane, Kensington                  | Vincent Street, Pimlico                    | 1381            
+158448282 | 2026-05-31 23:59 | 2026-06-01 00:04 | Duke Street Hill, London Bridge            | Curlew Street, Shad Thames                 | 273             
+158448283 | 2026-05-31 23:59 | 2026-06-01 00:37 | Tower Gardens , Tower                      | East Ferry Road, Cubitt Town               | 2251            
+158448284 | 2026-06-01 00:00 | 2026-06-01 00:16 | Belgrave Square, Belgravia                 | Riverlight North, Nine Elms                | 988             
+158448285 | 2026-06-01 00:00 | 2026-06-01 00:19 | Aylward Street, Stepney                    | Regent's Row , Haggerston                  | 1161            
+158448275 | 2026-05-31 23:58 | 2026-06-01 00:13 | Waterloo Road, South Bank                  | Wormwood Street, Liverpool Street          | 894             
+158448276 | 2026-05-31 23:58 | 2026-06-01 00:02 | Thorndike Close, West Chelsea              | Lots Road, West Chelsea                    | 240             
+
+## Missing values in the key columns
+
+missing_start_time | missing_start_station | missing_end_station | missing_duration
+-------------------+-----------------------+---------------------+-----------------
+0                  | 0                     | 0                   | 0               
+
+## Duplicate rental IDs
+
+rental_id | times_seen
+----------+-----------
+
+## Date range covered
+
+first_start      | last_start       | outside_range
+-----------------+------------------+--------------
+2026-05-17 00:00 | 2026-06-01 00:00 | 3            
+
+## Unrealistic durations: under 1 minute (false starts / re-docks) or over 24 hours (lost or faulty bikes)
+
+under_1_min | over_24_hours | shortest_seconds | longest_seconds
+------------+---------------+------------------+----------------
+3503        | 316           | 0                | 1336509        
+
+## Rows before and after cleaning
+
+rows_before | rows_after
+------------+-----------
+436202      | 432380    
+

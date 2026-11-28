@@ -1,0 +1,47 @@
+Results of sql/03_top_stations_and_routes.sql
+
+## Top ten start stations, ranked
+
+start_station                       | departures | popularity_rank
+------------------------------------+------------+----------------
+Hyde Park Corner, Hyde Park         | 3313       | 1              
+Waterloo Station 3, Waterloo        | 2270       | 2              
+Albert Gate, Hyde Park              | 2056       | 3              
+Black Lion Gate, Kensington Gardens | 2043       | 4              
+Argyle Street, Kings Cross          | 1866       | 5              
+Waterloo Station 1, Waterloo        | 1835       | 6              
+Hop Exchange, The Borough           | 1756       | 7              
+Serpentine Car Park, Hyde Park      | 1698       | 8              
+Exhibition Road, Knightsbridge      | 1654       | 9              
+Battersea Park Road, Nine Elms      | 1628       | 10             
+
+## Top ten routes (start station -> end station)
+
+start_station                                | end_station                                  | journeys
+---------------------------------------------+----------------------------------------------+---------
+Hyde Park Corner, Hyde Park                  | Hyde Park Corner, Hyde Park                  | 1031    
+Black Lion Gate, Kensington Gardens          | Black Lion Gate, Kensington Gardens          | 472     
+Albert Gate, Hyde Park                       | Albert Gate, Hyde Park                       | 455     
+Aquatic Centre, Queen Elizabeth Olympic Park | Aquatic Centre, Queen Elizabeth Olympic Park | 409     
+Podium, Queen Elizabeth Olympic Park         | Podium, Queen Elizabeth Olympic Park         | 373     
+Triangle Car Park, Hyde Park                 | Triangle Car Park, Hyde Park                 | 271     
+Park Lane , Hyde Park                        | Park Lane , Hyde Park                        | 256     
+Serpentine Car Park, Hyde Park               | Serpentine Car Park, Hyde Park               | 189     
+Ackroyd Drive, Bow                           | Maplin Street, Mile End                      | 179     
+Hyde Park Corner, Hyde Park                  | Albert Gate, Hyde Park                       | 176     
+
+## Stations with the most round trips (journey ends where it started)
+
+start_station                                     | round_trips
+--------------------------------------------------+------------
+Hyde Park Corner, Hyde Park                       | 1031       
+Black Lion Gate, Kensington Gardens               | 472        
+Albert Gate, Hyde Park                            | 455        
+Aquatic Centre, Queen Elizabeth Olympic Park      | 409        
+Podium, Queen Elizabeth Olympic Park              | 373        
+Triangle Car Park, Hyde Park                      | 271        
+Park Lane , Hyde Park                             | 256        
+Serpentine Car Park, Hyde Park                    | 189        
+Timber Lodge, Queen Elizabeth Olympic Park        | 176        
+Lee Valley VeloPark, Queen Elizabeth Olympic Park | 168        
+

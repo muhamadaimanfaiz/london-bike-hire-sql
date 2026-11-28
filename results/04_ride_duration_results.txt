@@ -1,0 +1,25 @@
+Results of sql/04_ride_duration.sql
+
+## Average duration and round-trip share by day type
+
+day_type | journeys | avg_minutes | round_trip_pct
+---------+----------+-------------+---------------
+Weekday  | 302096   | 18.4        | 2.8           
+Weekend  | 130284   | 23.1        | 4.6           
+
+## Long rides pull the average up, so check the 25th percentile, median and 75th percentile too
+
+day_type | p25_minutes | median_minutes | p75_minutes
+---------+-------------+----------------+------------
+Weekday  | 8.0         | 13.6           | 22.0       
+Weekend  | 8.7         | 15.6           | 27.0       
+
+## Journeys by duration band
+
+duration_band   | journeys
+----------------+---------
+1. under 10 min | 144616  
+2. 10 to 30 min | 221411  
+3. 30 to 60 min | 55393   
+4. over 60 min  | 10960   
+
